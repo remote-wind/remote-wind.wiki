@@ -1,0 +1,23 @@
+Create a new empty db
+```
+createdb -T template0 remote_wind_live_db
+```
+Populate it with correct structure:
+```
+rake db:migrate
+```
+Create a backup on heroku
+```
+heroku pgbackups:capture --app remote-wind
+```
+Get the URL
+```
+heroku pgbackups:url --app remote-wind
+```
+Download
+```
+curl -o latest.dump URL
+```
+Rebuild with data from heroku
+```
+pg_restore --verbose  --no-acl --no-owner --host=localhost -O --dbname=remote_wind_live_db latest.dump
