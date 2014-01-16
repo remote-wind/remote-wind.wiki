@@ -1,6 +1,7 @@
 Welcome to the remote-wind wiki!
 
 ## Topics:
+* [[How the weather station sends data]]
 * [[Production Server]]
 * [[Staging Server]]
 
