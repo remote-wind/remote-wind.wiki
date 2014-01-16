@@ -15,7 +15,11 @@ If you want to try out a feature in staging which is in a topical branch you nee
 NB! Be very careful when using push with  the `-f` flag!
 ### Copy the DB from production to the staging enviroment.
 1. Create a new capture:
-   ```heroku pgbackups:capture --app remote-wind```
+```SSH
+heroku pgbackups:capture --app remote-wind
+```
 2. Restore the staging DB from the capture:
-   ```heroku pgbackups:restore DATABASE `heroku pgbackups:url --app remote-wind` --app remote-wind-staging```
+```SSH
+heroku pgbackups:restore DATABASE `heroku pgbackups:url --app remote-wind` --app remote-wind-staging
+```
 
