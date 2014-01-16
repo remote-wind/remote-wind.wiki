@@ -4,7 +4,7 @@ The staging instance is available on Heroku.
 [http://www.remote-wind-staging.herokuapp.com](http://www.remote-wind-staging.herokuapp.com)
 `git@heroku.com:remote-wind-staging.git`
 
-Not that after adding a second Heroku remote you need to specify the `--app` when using the CLI (remote-wind or remote-wind-staging). 
+Not that after adding a second Heroku remote you need to specify `--app remote-wind` when using the CLI (or `--app remote-wind-staging`). 
 
 ## How-to:
 ### Add staging as a GIT remote
