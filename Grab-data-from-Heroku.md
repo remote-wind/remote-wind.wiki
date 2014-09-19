@@ -10,13 +10,9 @@ Create a backup on heroku
 ```
 heroku pgbackups:capture --app remote-wind
 ```
-Get the URL
-```
-heroku pgbackups:url --app remote-wind
-```
 Download
 ```
-curl -o latest.dump URL
+curl -o latest.dump `heroku pgbackups:url --app remote-wind`
 ```
 Rebuild with data from heroku
 ```
