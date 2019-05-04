@@ -8,7 +8,7 @@ rake db:migrate
 ```
 Create a backup on heroku
 ```
-heroku pgbackups:capture --app remote-wind
+heroku pg:backups:capture --app remote-wind
 ```
 Download
 ```
