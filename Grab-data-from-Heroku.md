@@ -12,7 +12,7 @@ heroku pg:backups:capture --app remote-wind
 ```
 Download
 ```
-curl -o latest.dump `heroku pgbackups:url --app remote-wind`
+curl -o latest.dump `heroku pg:backups:url --app remote-wind`
 ```
 Rebuild with data from heroku
 ```
